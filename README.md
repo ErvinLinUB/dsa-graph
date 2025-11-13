@@ -1,4 +1,4 @@
-# AVL Trees
+# Graph
 
-**AVL Trees Implementation:**
-- Lesson on October 16th, 2025.
+**Graph Implementation:**
+- Lesson on November 13th, 2025.
